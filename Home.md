@@ -7,7 +7,7 @@ The Physical Media Game Launcher is a game launcher that supports reading physic
 - Game Launcher
 
 ## Meetings
-<TBD>
+- TBD
 
 ## Team Members
 - Ali Hussain - Team Lead, Physical Media Manifest Creator, Merger, Device Listener, Library Manager, Controller Manager - [@Coolsonickirby](https://github.com/Coolsonickirby/)
