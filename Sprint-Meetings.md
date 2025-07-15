@@ -1,5 +1,6 @@
 ## Sprint 1
 **Attendees:** Ali, Sokol, Fabian, Pranav
+
 **Date:** 5/27/2025
 
 **Goal:** Get a working prototype for Presentation 1
@@ -16,6 +17,7 @@
 
 ## Sprint 2
 **Attendees:** Ali, Sokol, Fabian, Pranav
+
 **Date:** 6/10/2025
 
 **Goal:** Improve UI for the launcher and work on Physical Device Manifest Creator
@@ -32,6 +34,7 @@
 
 ## Sprint 3
 **Attendees:** Ali, Sokol, Fabian
+
 **Date:** 7/8/2025
 
 **Goal:** Keep improving UI for the launcher and keep working on Physical Device Manifest Creator
