@@ -29,3 +29,19 @@
 - Fabian: Work on upgrading the Library Manager UI
 
 - Pranav: Work on upgrading Settings Manager UI
+
+## Sprint 3
+**Attendees:** Ali, Sokol, Fabian
+**Date:** 7/8/2025
+
+**Goal:** Keep improving UI for the launcher and keep working on Physical Device Manifest Creator
+
+**To-Do:**
+
+- Ali: Keep working on the Physical Device Manifest Creator
+
+- Sokol: Work on proper in-launcher avatar selection for User Profile
+
+- Fabian: Work on adding Themes to the Launcher
+
+- Pranav: T.B.D.
